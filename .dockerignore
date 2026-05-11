@@ -1,0 +1,16 @@
+.git
+node_modules
+dist
+*.db
+*.sqlite
+*.sqlite3
+.env.local
+.env.*.local
+coverage
+.vscode
+.idea
+*.log
+logs
+.DS_Store
+docker-run-screenshot.png
+docker-api-smoke.txt
